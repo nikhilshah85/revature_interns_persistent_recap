@@ -1,0 +1,46 @@
+
+
+
+	1. ASP.Net Is a Platform to create web applications
+		also supports development of REST api application 
+	2. it uses MVC design pattern for development
+		MVC = Model View Controller
+		a web is divided into 3 parts
+
+		M - Model
+		V - View 
+		C - Controller
+
+	--------------------------------------
+		Model(C#) - this is the data part of the application 
+			This is where you perform data related operations like
+				Pull Data from data source (Database, XML Files,REST, Collection etc...)
+					CRUD Operations 
+					Fileter,Sort,Execute SP, Transactions, Validations, Conversion, cal
+					etc....
+		View(.cshtml) - this is the UI part of the application which users will see
+			you use HTML, CSS, JS, JQUERY, UI Frameworks like React, bootstrap, etc....
+
+		Controller(C#) - this controls Model, View, and other functionalities of the application
+			authentication, authorization, session management, caching, encryption, decryption, 
+			security etc....
+
+		all the request which comes on the server, comes to Controller first
+			depending on the kind of request (Get,Put,Post,Delete)
+				it will return the view
+			it collects data from view and passes it to Model 
+			or
+			it collects data from model and passes it to view
+
+
+
+
+
+
+
+
+
+
+
+
+	

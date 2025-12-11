@@ -1,0 +1,110 @@
+				Dependency Injection
+1.
+As a developer, we create a lot of objects in a application
+
+This objects are created of a class in another class, which is not a problem ,but it is a developers responsibility to clear(destroy) that object after it use
+
+We destroy the objects by writing destructors, but we have been told by Microsoft that in C# you do not need
+	a destructor, because, it is something to do with the memory and it is very complicated and difficult
+	concept for developers to access the memory and destroy the objects, we need a point but .net does not have the pointer concept,
+
+
+instead we have GC, garbage collector which is trained to deal with object clearance and destruction, 
+so we do not need to worry, GC will come and destroy the objects for you
+	Which makes developers life good and easy 
+	
+Problem : GC comes at a Random time, but this days web server cannot rely on it as user request can go high
+	any point of time, when we have total users growing day by day, request is increasing as well
+		
+		thus garbage is not collected on time it degrades the performance a lot many times even the 
+	server will need the restart or it may crash
+--------
+2. We also have GC.Collect() and GC.Finalize(), which is manually and forcefully calling the GC to clear the memory
+
+	but the problem is this is a Manual task, we expect automation 
+
+3. Apart from destruction of objects, we also face a problem with object and data sharein between multiple
+	a. request and response for the same user
+	b. data shareing between multiple users
+
+	This is a problem with every framework, .net, Java, Python, Angular, React etc....
+
+
+	Thus below is the solution
+	1. let server create the object and destroy the object, developer will not do both
+		you will need to create a variable of that class to access the object and use its methods 		and properties
+	2. server will create different types of object - there are 3 types - developer needs to learn which type of object server needs to create depending on the case they are working on 
+
+		object types
+			a. SingleTon(Global) - this means object will be only 1 when server starts and same object 				will be used till server restarts
+
+			use this type when you want to share data between mulitple users 
+			eg. Railway ticketing schedule 
+			    Flight Ticket schedule
+			  use it for the class which tries to use same code as well like connectionstring
+		**this object is created when server starts and destroyed when server stops/restart	
+
+			b.scoped(PerSession) - this is 1 object for every user
+			use this when user wants to work with the data which needs to be exchanged between 
+			their multiple request and response
+			eg. Banking site, user logs in, server collect their detail from database server
+			after that user will want to check balance, download statement, place a request, 			etc. (private object fir every user)
+		**this object is created when user logs in and accesses the method/property for the first time in a session 
+		is destroyed when user logs out or session time out(20 mins by default if inactive)
+
+		
+			c. Transcient(PerCall) - this is per call 
+			use this when data changes very frequently, eg. stock market, live cricket score, 			ticket avability,etc....
+		when the method is called, new object is created on server, processed and output is send to user, server will destroy the object
+
+	2 step implementation 
+)
+	a. create a variable (at class level, in property, in method)
+	b. take reference from the server about the new object created, we need to register the class
+	in program.cs with 1 of the methods discussed above
+
+
+	They can be configured at 3 levels
+	1. Constructor (this is applicable for whole class, all the methods, properties, events etc..)
+	2. Propery (applicable for specific propery)
+	3. Method (application for specific function / method)	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+			
+
+
+
+
+
+			
+
+
+
+
+
+
+
+
+
+
+
+
+

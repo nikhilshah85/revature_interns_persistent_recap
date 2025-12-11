@@ -1,0 +1,6 @@
+@shoppingAPI_HostAddress = http://localhost:5086
+
+GET {{shoppingAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

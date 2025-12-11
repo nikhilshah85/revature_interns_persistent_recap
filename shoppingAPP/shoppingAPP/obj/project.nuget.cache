@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "TUT3J2VSlqPHO8SLBC2G59tKnorC4d8sEeitDSbwOPjv4UXnbVVLWiF6J9I1/HTgFqjSbrfNPqGCvLuxfcje9w==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\nikhi\\OneDrive\\Desktop\\ASP.Net Day 5\\shoppingAPP\\shoppingAPP\\shoppingAPP.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\nikhi\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\7.0.20\\microsoft.windowsdesktop.app.ref.7.0.20.nupkg.sha512",
+    "C:\\Users\\nikhi\\.nuget\\packages\\microsoft.netcore.app.ref\\7.0.20\\microsoft.netcore.app.ref.7.0.20.nupkg.sha512",
+    "C:\\Users\\nikhi\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\7.0.20\\microsoft.aspnetcore.app.ref.7.0.20.nupkg.sha512",
+    "C:\\Users\\nikhi\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\7.0.20\\microsoft.netcore.app.host.win-x64.7.0.20.nupkg.sha512"
+  ],
+  "logs": []
+}
